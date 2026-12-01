@@ -18,10 +18,10 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 40367.2,
-      "last_raw_text": "40,367.20",
-      "last_success": true,
-      "status": "active",
+      "last_amount": 0.0,
+      "last_raw_text": "Scrape Cancelled",
+      "last_success": false,
+      "status": "idle",
       "eod_yesterday_selector": "div#root > div > div > div:nth-of-type(2) > div > div > div",
       "is_eod": true
     },
@@ -41,10 +41,10 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 7544.0,
-      "last_raw_text": "\u20b17,544",
-      "last_success": true,
-      "status": "active",
+      "last_amount": 0.0,
+      "last_raw_text": "Scrape Cancelled",
+      "last_success": false,
+      "status": "idle",
       "is_eod": true,
       "eod_url": "https://partner.foodpanda.com/dashboard?vendor=FP_PH;klbr",
       "eod_dropdown_selector": "div#root > div > div > div:nth-of-type(3) > div > div > div > div:nth-of-type(2) > article:nth-of-type(2) > div:nth-of-type(2) > nav > div:nth-of-type(2) > div > button:nth-of-type(2) > span",
@@ -69,8 +69,8 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 16465.6,
-      "last_raw_text": "16,465.60",
+      "last_amount": 13893.05,
+      "last_raw_text": "13,893.05",
       "last_success": true,
       "status": "active",
       "is_eod": true,
@@ -92,10 +92,10 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 13572.0,
-      "last_raw_text": "\u20b113,572",
-      "last_success": true,
-      "status": "active",
+      "last_amount": 0.0,
+      "last_raw_text": "Not Found",
+      "last_success": false,
+      "status": "idle",
       "is_eod": true,
       "eod_url": "https://partner.foodpanda.com/dashboard?vendor=FP_PH;vt23",
       "eod_dropdown_selector": "",
@@ -152,10 +152,10 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 14588.35,
-      "last_raw_text": "\u20b114,588.35 (30 stores)",
+      "last_amount": 0.0,
+      "last_raw_text": "Finance\nHelp & Support\nTransactions\nPayouts\nReports\nType of ID\nAll stores\nDownload\nSummary\nFor selected store and date range\nNet Sales\n\u20b133,048.69\nGrabPay payments\n0\nOrders\n53\nSTORE\tCITY\tGRABPAY PAYMENTS\tORDERS\tNET TOTAL (\u20b1)\n\n\n\u00a0\n\t\n\u00a0\n\t\n\u00a0\n\t\n\u00a0\n\t\n\u00a0\n\nChicken Factory - Caloocan\tCaloocanCity\t0\t0\t0\nUlam Factory - Caloocan\tCaloocanCity\t0\t5\t2,482\nChow Queen - Caloocan\tCaloocanCity\t0\t0\t0\nTea Lee Ling - Caloocan\tCaloocanCity\t0\t0\t0\nKore-Korean Restaurant - Caloocan\tCaloocanCity\t0\t0\t0\nKaburi Co Ramen - Caloocan\tCaloocanCity\t0\t1\t532\nAl Dente's Pizza - Caloocan\tCaloocanCity\t0\t0\t0\nSeafood Shabang - Caloocan\tCaloocanCity\t0\t1\t215\nRamen Dori - Caloocan\tCaloocanCity\t0\t0\t0\nSeafoodies - Caloocan\tCaloocanCity\t0\t0\t0\nShawarma Flame - Caloocan\tCaloocanCity\t0\t0\t0\nUlam Xpress - Caloocan\tCaloocanCity\t0\t1\t1,222\nChicken Fryday - Caloocan\tCaloocanCity\t0\t0\t0\nCheese on Dough - Caloocan\tCaloocanCity\t0\t0\t0\nNisu Ramen - Caloocan\tCaloocanCity\t0\t3\t821\nChicken GoGo - Caloocan\tCaloocanCity\t0\t0\t0\nSopranos Pizza - Caloocan\tCaloocanCity\t0\t1\t599\nExpress Party Tray - Caloocan\tCaloocanCity\t0\t0\t0\nRamen Buri - Caloocan\tCaloocanCity\t0\t0\t0\nUlam Today - Caloocan\tCaloocanCity\t0\t5\t3,322\nKimchi Kingdom - Caloocan\tCaloocanCity\t0\t1\t288\nThai Asian Express - Caloocan\tCaloocanCity\t0\t2\t1,122\nBente Meals - Caloocan\tCaloocanCity\t0\t2\t392\nTaco Mexicano - Caloocan\tCaloocanCity\t0\t0\t0\nPizza Factory - Caloocan\tCaloocanCity\t0\t1\t299\nTaco & Shawarma - Caloocan\tCaloocanCity\t0\t0\t0\nSeafood Factory - Caloocan\tCaloocanCity\t0\t0\t0\nBangkok Modern - Caloocan\tCaloocanCity\t0\t0\t0\nAll About Silog - Caloocan\tCaloocanCity\t0\t1\t285\nMang Donald's Tapsilog - Caloocan\tDavaoCity\t0\t0\t0\nPancit Factory - San Fernando\tSanFernandoCity\t0\t1\t374\nTaco & Shawarma - San Fernando\tSanFernandoCity\t0\t0\t0\nKimchi Kingdom - San Fernando\tSanFernandoCity\t0\t0\t0\nSeafoodies - San Fernando\tSanFernandoCity\t0\t0\t0\nKaburi Co Ramen - San Fernando\tSanFernandoCity\t0\t0\t0\nChicken Factory - San Fernando\tSanFernandoCity\t0\t1\t1,144\nCrispy Pata Factory - San Fernando\tSanFernandoCity\t0\t0\t0\nNisu Ramen - San Fernando\tSanFernandoCity\t0\t0\t0\nExpress Party Tray - San Fernando\tSanFernandoCity\t0\t0\t0\nThai Asian Express - San Fernando\tSanFernandoCity\t0\t0\t0\nSeafood Factory - San Fernando\tSanFernandoCity\t0\t2\t1,334\nPancit 2 GO - San Fernando\tSanFernandoCity\t0\t0\t0\nBangkok Modern - San Fernando\tSanFernandoCity\t0\t0\t0\nTita's Crispy Pata - San Fernando\tSanFernandoCity\t0\t0\t0\nCheese on Dough - San Fernando\tSanFernandoCity\t0\t0\t0\nUlam Xpress - San Fernando\tSanFernandoCity\t0\t2\t536\nTaco Mexicano - San Fernando\tSanFernandoCity\t0\t0\t0\nShawarma Flame - San Fernando\tSanFernandoCity\t0\t0\t0\nKore-Korean Restaurant - San Fernando\tSanFernandoCity\t0\t1\t468\nLolo's Crispy Pata\u00a0- San Fernando\tSanFernandoCity\t0\t1\t218\nAll About Silog - San Fernando\tSanFernandoCity\t0\t3\t382\nAl Dente's Pizza and Pasta by Air Kitchen - San Fernando\tSanFernandoCity\t0\t1\t330\nUlam Factory - San Fernando\tSanFernandoCity\t0\t3\t1,214\nChow Queen - San Fernando\tSanFernandoCity\t0\t0\t0\nSopranos Pizza - San Fernando\tSanFernandoCity\t0\t0\t0\nMang Donald's Tapsilog - San Fernando\tSanFernandoCity\t0\t2\t1,013\nRamen Dori - San Fernando\tSanFernandoCity\t0\t3\t1,405\nChicken GoGo by Air Kitchen - San Fernando\tSanFernandoCity\t0\t0\t0\nUlam Today - San Fernando\tSanFernandoCity\t0\t2\t971\nBente Meals - San Fernando\tSanFernandoCity\t0\t2\t852",
       "last_success": true,
-      "status": "active",
+      "status": "idle",
       "is_eod": true,
       "eod_dropdown_selector": "div#rc-tabs-0-panel-overview > div > div > div > div > div > div:nth-of-type(3) > div > button",
       "eod_yesterday_selector": "div#rc-tabs-0-panel-overview > div > div > div > div > div > div:nth-of-type(3) > div > button"
@@ -176,10 +176,10 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 19763.0,
-      "last_raw_text": "\u20b119,763",
-      "last_success": true,
-      "status": "active",
+      "last_amount": 0.0,
+      "last_raw_text": "Not Found",
+      "last_success": false,
+      "status": "idle",
       "is_eod": true
     },
     {
@@ -237,8 +237,8 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 13555.6,
-      "last_raw_text": "\u20b113,555.60 (Overall \u20b128,143.95 - Caloocan \u20b114,588.35)",
+      "last_amount": 33048.69,
+      "last_raw_text": "\u20b133,048.69 (Overall \u20b133,048.69 - Caloocan \u20b10.00)",
       "last_success": true,
       "status": "active",
       "is_eod": true
@@ -259,15 +259,15 @@
         "width": 320,
         "height": 340
       },
-      "last_amount": 8461.0,
-      "last_raw_text": "\u20b18,461",
+      "last_amount": 9857.0,
+      "last_raw_text": "\u20b19,857",
       "last_success": true,
       "status": "active",
       "is_eod": true
     }
   ],
-  "eod_total_sales": 134316.75,
-  "eod_last_updated": "2026-10-12 15:45:06 (Yesterday EOD)",
-  "timestamp": "2026-10-12 15:45:06",
-  "eod_date": "2026-10-12"
+  "eod_total_sales": 56798.740000000005,
+  "eod_last_updated": "2026-11-13 00:16:09 (Yesterday EOD)",
+  "timestamp": "2026-11-13 00:16:09",
+  "eod_date": "2026-11-13"
 }

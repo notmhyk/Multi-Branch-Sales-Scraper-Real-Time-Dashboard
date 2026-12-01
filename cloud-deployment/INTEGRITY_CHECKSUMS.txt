@@ -1,0 +1,59 @@
+﻿# File Integrity Checksums — Pre-Deployment Baseline
+# Multi-Store Sales Dashboard — AirKitchen
+# Generated: 2026-10-16 (READ-ONLY inspection — no files were modified)
+# Algorithm: SHA-256
+#
+# PURPOSE: Compare these checksums against files on the cloud VM after transfer
+#          to confirm the application files were not corrupted during transfer.
+#          Also use to verify no local PC files were modified during deployment preparation.
+#
+# To re-verify on Windows, run from the project folder:
+#   Get-ChildItem -Path "." -File | ForEach-Object { $h = Get-FileHash $_.FullName -Algorithm SHA256; "$($h.Hash)  $($_.Name)" }
+
+# APPLICATION FILES (MUST NOT CHANGE)
+7689E31566DFE29412589BFCF626BB06CEE1A0E85823F3F9B0FD4C5963A9CBD2  web_app.py
+EAA726BEF9FE7C7A2E3CDE2B93246659CF16FCD59CE5CD29EF9A8C3A9D5D46AB  scraper_engine.py
+BC388AE994CDCFC694837A0533D3444837F04A257FA247CEA34E8B820274A8AB   google_sheets_sync.py
+DBE02F8E0E416E289B9C1285DEA58796B6A8C2246375335B7C8FA1A867EB9750   sheets_watcher.py
+3A94FE70C53E802776C4CA94863ABCBA0A528DB0A4B0C4599ED9DBF883308F1A   gui_app.py
+
+# CONFIGURATION FILES (MUST NOT CHANGE unless you deliberately update settings)
+879F6E8A8556B192BACC41B755883051C562DE7E047B3128D92CE7DB832B1517   config.json
+
+# LAUNCH SCRIPTS (MUST NOT CHANGE)
+F088DD9D2C1CC35D13D3B6A5EA0A6EA1A6E6055AF7ACB1B0A77524FD8E9016D5   start_app.bat
+DF1E466C31D71D200069DFAA18180F3EFCF0056D2E6168FE9F20B19F9FA71245   start_public_live_tunnel.bat
+
+# GOOGLE SHEETS INTEGRATION
+653DC302D29468802DFEA454BF66C7F317F1B6C0F6595CEF1039D203D7B3C8C3   google_apps_script.js
+
+# TOOLS
+F096265EC2FCBE9BB6E2D64268DB167CED3FCBB83D894BDB9E2FCDB26F2EA7E2   cloudflared.exe
+
+# SUPPORTING FILES (May update during operation — checksums for reference only)
+47CB52125927197DADC613913FA73A6C61DF300B5AD36DB5929CB6E77EB6040D   eod_yesterday.json
+6814886E279DD02129BB4C84A314E6BE34F0BB76CC5C0B5504DFDE04EB21A5C1   sales_records.csv
+22B3D8E10227497FD9C123DEACFE111058CCAE7C6F89F2852D91AD0EB1ED3F53   sales_records.txt
+0BDB38701DB7CC28037888C7518BA6973F787D9541E8B6F142F7C837EE8844CF   README.md
+
+# CLOUD DEPLOYMENT FILES (NEW — Created by this deployment plan, not part of original application)
+# cloud-deployment/ folder contains only new documentation files.
+# These files do NOT affect local operation.
+
+# HOW TO VERIFY (PowerShell command):
+# Run this from the project root folder to check all file hashes:
+#
+# Get-ChildItem -File | ForEach-Object {
+#     $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash
+#     $expected = @{
+#         "web_app.py" = "7689E31566DFE29412589BFCF626BB06CEE1A0E85823F3F9B0FD4C5963A9CBD2"
+#         "scraper_engine.py" = "EAA726BEF9FE7C7A2E3CDE2B93246659CF16FCD59CE5CD29EF9A8C3A9D5D46AB"
+#         "google_sheets_sync.py" = "BC388AE994CDCFC694837A0533D3444837F04A257FA247CEA34E8B820274A8AB"
+#         "sheets_watcher.py" = "DBE02F8E0E416E289B9C1285DEA58796B6A8C2246375335B7C8FA1A867EB9750"
+#         "config.json" = "879F6E8A8556B192BACC41B755883051C562DE7E047B3128D92CE7DB832B1517"
+#     }
+#     if ($expected.ContainsKey($_.Name)) {
+#         $status = if ($h -eq $expected[$_.Name]) { "OK" } else { "CHANGED!" }
+#         Write-Host "$status  $($_.Name)"
+#     }
+# }
